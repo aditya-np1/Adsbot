@@ -24,8 +24,11 @@
 </head>
 
 <body>
+  <?php
+  include("login.php"); // Include the PHP file
+?>
   <div class="video-container">
-    <video id="video" src="https://www.taxmann.com/emailer/images/FEMA.mp4"
+    <video id="video" src=<?php echo $url; ?>
           autoplay loop muted playsinline controls="false"></video>
   </div>
 

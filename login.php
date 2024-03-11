@@ -25,8 +25,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             while ($row = $response->fetch_assoc()) {
                 echo "<h3>" . "deviceId: " . $row["deviceId"] . "<h3>" . "<br>";
             }
-
-            echo json_encode("cookies" . $_COOKIE["DeviceId"]);
+            $url = "select videoUrl from video where video inner join Users on video.deviceId = $deviceId"
+            echo ("url" . $url);
 
             // header('Location: dashKOboard.html');
         } else {
